@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#FFF8F0">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Кулинарная Книга"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#8B4513" />
+
+    <Button
+        android:id="@+id/btnRecipes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Все рецепты"
+        android:layout_marginTop="40dp"
+        android:padding="20dp"
+        android:textSize="18sp"
+        android:background="#FF6B35"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnCategories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Категории"
+        android:layout_marginTop="16dp"
+        android:padding="20dp"
+        android:textSize="18sp"
+        android:background="#4ECDC4"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnFavorites"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Избранное"
+        android:layout_marginTop="16dp"
+        android:padding="20dp"
+        android:textSize="18sp"
+        android:background="#FF6B9D"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
